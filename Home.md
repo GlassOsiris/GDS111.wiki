@@ -1,2 +1,2 @@
-Welcome to the GDS111 wiki!
+Welcome to the GDS111 wiki! \n
 Thomas is a pooper
